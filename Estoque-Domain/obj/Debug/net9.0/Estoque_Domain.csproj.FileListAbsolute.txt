@@ -1,0 +1,11 @@
+C:\Projetos\Ecommerce\Estoque-Domain\bin\Debug\net9.0\Estoque_Domain.deps.json
+C:\Projetos\Ecommerce\Estoque-Domain\bin\Debug\net9.0\Estoque_Domain.dll
+C:\Projetos\Ecommerce\Estoque-Domain\bin\Debug\net9.0\Estoque_Domain.pdb
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\Estoque_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\Estoque_Domain.AssemblyInfoInputs.cache
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\Estoque_Domain.AssemblyInfo.cs
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\Estoque_Domain.csproj.CoreCompileInputs.cache
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\Estoque_Domain.dll
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\refint\Estoque_Domain.dll
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\Estoque_Domain.pdb
+C:\Projetos\Ecommerce\Estoque-Domain\obj\Debug\net9.0\ref\Estoque_Domain.dll

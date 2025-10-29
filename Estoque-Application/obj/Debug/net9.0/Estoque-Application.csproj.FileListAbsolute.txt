@@ -1,0 +1,15 @@
+C:\Projetos\Ecommerce\Estoque-Application\bin\Debug\net9.0\Estoque-Application.deps.json
+C:\Projetos\Ecommerce\Estoque-Application\bin\Debug\net9.0\Estoque-Application.dll
+C:\Projetos\Ecommerce\Estoque-Application\bin\Debug\net9.0\Estoque-Application.pdb
+C:\Projetos\Ecommerce\Estoque-Application\bin\Debug\net9.0\Estoque_Domain.dll
+C:\Projetos\Ecommerce\Estoque-Application\bin\Debug\net9.0\Estoque_Domain.pdb
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-Application.csproj.AssemblyReference.cache
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-Application.AssemblyInfoInputs.cache
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-Application.AssemblyInfo.cs
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-Application.csproj.CoreCompileInputs.cache
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-.543D014C.Up2Date
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-Application.dll
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\refint\Estoque-Application.dll
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\Estoque-Application.pdb
+C:\Projetos\Ecommerce\Estoque-Application\obj\Debug\net9.0\ref\Estoque-Application.dll
