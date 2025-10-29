@@ -1,0 +1,95 @@
+# Build results
+bin/
+obj/
+out/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+*.dll
+*.exe
+*.pdb
+*.appx
+*.appxupload
+*.appxbundle
+*.msix
+*.msixupload
+*.msixbundle
+
+# Visual Studio / Rider / VSCode
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Logs e temporários
+*.log
+*.tlog
+*.tmp
+*.bak
+*.old
+
+# Arquivos de configuração sensíveis
+appsettings.Development.json
+appsettings.Local.json
+appsettings.Production.json
+appsettings.Staging.json
+appsettings.Test.json
+.env
+.env.*
+
+# Banco de dados local
+*.mdf
+*.ldf
+*.db
+*.sqlite
+*.db-shm
+*.db-wal
+
+# Testes e relatórios
+TestResults/
+*.coverage
+*.coveragexml
+*.testresult.xml
+
+# Ferramentas e cache
+_ReSharper.Caches/
+_ReSharper*/
+*.DotSettings.user
+*.ncrunchsolution
+*.ncrunchproject
+*.sass-cache/
+node_modules/
+bower_components/
+
+# Publicação / deploy
+publish/
+wwwroot/lib/
+wwwroot/dist/
+wwwroot/node_modules/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Arquivos de backup e temporários de editores
+~$*
+*.swp
+*.swo
+*.tmp
+*.temp
